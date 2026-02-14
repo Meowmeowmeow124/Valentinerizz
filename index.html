@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentinelove1 ❤️</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#ffd6e8;
+    overflow:hidden;
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:30px;
+    opacity:0;
+    transition:opacity 0.8s ease;
+}
+
+.slide.active{
+    opacity:1;
+}
+
+h1{
+    font-size:26px;
+    color:#333;
+    line-height:1.6;
+    max-width:85%;
+}
+
+button{
+    position:fixed;
+    bottom:35px;
+    left:50%;
+    transform:translateX(-50%);
+    padding:12px 25px;
+    font-size:15px;
+    border:none;
+    border-radius:25px;
+    background:#ff4f81;
+    color:white;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="slide active">
+    <h1>Hey, 😔</h1>
+</div>
+
+<div class="slide">
+    <h1>You are the strongest girl</h1>
+</div>
+
+<div class="slide">
+    <h1>and the most cutest</h1>
+</div>
+
+<div class="slide">
+    <h1>I wished I could have held your hands, looked into your eyes and kissed you today on Valentine's Day</h1>
+</div>
+
+<div class="slide">
+    <h1>But fake bhindoo ko itna karne ka kaha naseeb 😔</h1>
+</div>
+
+<div class="slide">
+    <h1>anyways</h1>
+</div>
+
+<div class="slide">
+    <h1>Happy Valentine's Dayyy, I love youuu Tania 🥀😔</h1>
+</div>
+
+<button onclick="nextSlide()">Tap here to get to the next slide</button>
+
+<script>
+let current = 0;
+const slides = document.querySelectorAll(".slide");
+
+function nextSlide(){
+    slides[current].classList.remove("active");
+    current++;
+
+    if(current >= slides.length){
+        current = 0;
+    }
+
+    slides[current].classList.add("active");
+}
+</script>
+
+</body>
+  </html>
